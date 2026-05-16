@@ -1,0 +1,8 @@
+vendor
+main
+uploads
+outputs
+*.xlsx
+.DS_Store
+.idea
+.vscode
